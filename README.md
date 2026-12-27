@@ -12,11 +12,11 @@ On 24 August 2016, a USB drive (`MIRANDA_PRI`) was connected to `we8105desk` (19
 
 **Process chain**
 
-![Process chain](Screenshot From 2026-12-27 14-01-38.png)
+Screenshot From 2026-12-27 14-01-38.png
 
 **Ransomware alerts**
 
-![Ransomware alerts](Screenshot From 2026-12-27 14-21-11.png)
+Screenshot From 2026-12-27 14-21-11.png
 
 
 ## Timeline
